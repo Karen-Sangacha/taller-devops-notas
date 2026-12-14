@@ -5,7 +5,7 @@ package taller.notas;
  */
 public class Estudiante {
 
-    private final String nombre;
+    private final String nombre
     private final double nota1;
     private final double nota2;
 
